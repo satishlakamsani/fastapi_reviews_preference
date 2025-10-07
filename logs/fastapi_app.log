@@ -1,0 +1,581 @@
+2025-10-06 12:20:17,866 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:20:19,222 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:20:19,236 | INFO | fastapi_app | Database tables ready
+2025-10-06 12:40:48,285 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:40:50,179 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:40:50,209 | INFO | fastapi_app | Database tables ready
+2025-10-06 12:42:12,326 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:42:13,505 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:42:13,516 | INFO | fastapi_app | Database tables ready
+2025-10-06 12:45:13,268 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:45:14,651 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:45:14,665 | INFO | fastapi_app | Database tables ready
+2025-10-06 12:55:14,941 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:55:16,313 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 12:55:16,326 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:00:18,867 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:00:18,884 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:00:38,955 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:00:38,968 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:38,970 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:00:38,972 | INFO | fastapi_app | Response: 200
+2025-10-06 13:00:38,979 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:00:38,979 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:38,979 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:00:38,996 | INFO | fastapi_app | Response: 200
+2025-10-06 13:00:39,004 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:00:39,010 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:39,012 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:00:39,018 | INFO | fastapi_app | Response: 204
+2025-10-06 13:00:39,018 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:00:39,024 | INFO | fastapi_app | Response: 404
+2025-10-06 13:00:39,028 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:00:39,028 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:39,041 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:00:39,046 | INFO | fastapi_app | Response: 200
+2025-10-06 13:00:39,056 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:00:39,064 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:39,066 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:00:39,069 | INFO | fastapi_app | Response: 200
+2025-10-06 13:00:39,080 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:00:39,086 | INFO | fastapi_app | Response: 201
+2025-10-06 13:00:39,086 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:00:39,093 | INFO | fastapi_app | Response: 204
+2025-10-06 13:00:39,096 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:00:39,096 | INFO | fastapi_app | Response: 200
+2025-10-06 13:10:17,841 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:10:19,139 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:10:19,149 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:11:14,538 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:11:14,554 | INFO | fastapi_app | Response: 201
+2025-10-06 13:11:14,558 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:11:14,558 | INFO | fastapi_app | Response: 200
+2025-10-06 13:11:14,567 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:11:14,569 | INFO | fastapi_app | Response: 201
+2025-10-06 13:11:14,569 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:11:14,577 | INFO | fastapi_app | Response: 200
+2025-10-06 13:11:14,586 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:11:14,590 | INFO | fastapi_app | Response: 201
+2025-10-06 13:11:14,593 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:11:14,596 | INFO | fastapi_app | Response: 204
+2025-10-06 13:11:14,596 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:11:14,603 | INFO | fastapi_app | Response: 404
+2025-10-06 13:11:14,612 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:11:14,636 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:11:14,657 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:15:19,475 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:15:20,827 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:15:20,843 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:16:46,899 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:16:46,918 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:46,924 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:16:46,926 | INFO | fastapi_app | Response: 200
+2025-10-06 13:16:46,933 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:16:46,939 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:46,939 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:16:46,950 | INFO | fastapi_app | Response: 200
+2025-10-06 13:16:46,961 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:16:46,968 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:46,968 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:16:46,973 | INFO | fastapi_app | Response: 204
+2025-10-06 13:16:46,973 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:16:46,978 | INFO | fastapi_app | Response: 404
+2025-10-06 13:16:46,989 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:16:47,000 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:47,001 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:16:47,006 | INFO | fastapi_app | Response: 200
+2025-10-06 13:16:47,006 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:16:47,017 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:47,017 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:16:47,017 | INFO | fastapi_app | Response: 200
+2025-10-06 13:16:47,034 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:16:47,043 | INFO | fastapi_app | Response: 201
+2025-10-06 13:16:47,046 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:16:47,046 | INFO | fastapi_app | Response: 204
+2025-10-06 13:16:47,053 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:16:47,059 | INFO | fastapi_app | Response: 200
+2025-10-06 13:20:47,716 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:20:47,748 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,752 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:20:47,756 | INFO | fastapi_app | Response: 200
+2025-10-06 13:20:47,790 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:20:47,798 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,802 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:20:47,811 | INFO | fastapi_app | Response: 200
+2025-10-06 13:20:47,828 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:20:47,841 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,847 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:20:47,856 | INFO | fastapi_app | Response: 204
+2025-10-06 13:20:47,859 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:20:47,863 | INFO | fastapi_app | Response: 404
+2025-10-06 13:20:47,875 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:20:47,875 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,875 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:20:47,887 | INFO | fastapi_app | Response: 200
+2025-10-06 13:20:47,897 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:20:47,902 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,905 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:20:47,915 | INFO | fastapi_app | Response: 200
+2025-10-06 13:20:47,920 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:20:47,925 | INFO | fastapi_app | Response: 201
+2025-10-06 13:20:47,925 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:20:47,936 | INFO | fastapi_app | Response: 204
+2025-10-06 13:20:47,936 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:20:47,942 | INFO | fastapi_app | Response: 200
+2025-10-06 13:25:07,013 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:25:07,040 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:25:37,945 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:25:37,947 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:37,960 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:25:37,963 | INFO | fastapi_app | Response: 200
+2025-10-06 13:25:37,967 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:25:37,976 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:37,976 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:25:37,985 | INFO | fastapi_app | Response: 200
+2025-10-06 13:25:37,987 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:25:37,996 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:38,003 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:25:38,008 | INFO | fastapi_app | Response: 204
+2025-10-06 13:25:38,008 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:25:38,014 | INFO | fastapi_app | Response: 404
+2025-10-06 13:25:38,025 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:25:38,037 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:38,039 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:25:38,043 | INFO | fastapi_app | Response: 200
+2025-10-06 13:25:38,052 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:25:38,054 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:38,054 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:25:38,071 | INFO | fastapi_app | Response: 200
+2025-10-06 13:25:38,075 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:25:38,084 | INFO | fastapi_app | Response: 201
+2025-10-06 13:25:38,088 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:25:38,090 | INFO | fastapi_app | Response: 204
+2025-10-06 13:25:38,096 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:25:38,101 | INFO | fastapi_app | Response: 200
+2025-10-06 13:33:14,549 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:33:14,556 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,556 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:33:14,568 | INFO | fastapi_app | Response: 200
+2025-10-06 13:33:14,576 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:33:14,584 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,586 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:33:14,593 | INFO | fastapi_app | Response: 200
+2025-10-06 13:33:14,602 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:33:14,612 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,612 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:33:14,618 | INFO | fastapi_app | Response: 204
+2025-10-06 13:33:14,618 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:33:14,626 | INFO | fastapi_app | Response: 404
+2025-10-06 13:33:14,626 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:33:14,644 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,644 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:33:14,647 | INFO | fastapi_app | Response: 200
+2025-10-06 13:33:14,661 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:33:14,669 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,672 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:33:14,680 | INFO | fastapi_app | Response: 200
+2025-10-06 13:33:14,686 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:33:14,693 | INFO | fastapi_app | Response: 201
+2025-10-06 13:33:14,698 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:33:14,702 | INFO | fastapi_app | Response: 204
+2025-10-06 13:33:14,704 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:33:14,710 | INFO | fastapi_app | Response: 200
+2025-10-06 13:40:47,720 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:40:47,737 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:43:39,048 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:43:39,059 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,065 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-06 13:43:39,065 | INFO | fastapi_app | Response: 200
+2025-10-06 13:43:39,075 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:43:39,081 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,083 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-06 13:43:39,091 | INFO | fastapi_app | Response: 200
+2025-10-06 13:43:39,103 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-06 13:43:39,109 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,111 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-06 13:43:39,115 | INFO | fastapi_app | Response: 204
+2025-10-06 13:43:39,115 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-06 13:43:39,124 | INFO | fastapi_app | Response: 404
+2025-10-06 13:43:39,124 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:43:39,140 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,140 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-06 13:43:39,147 | INFO | fastapi_app | Response: 200
+2025-10-06 13:43:39,160 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:43:39,163 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,166 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-06 13:43:39,173 | INFO | fastapi_app | Response: 200
+2025-10-06 13:43:39,186 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-06 13:43:39,186 | INFO | fastapi_app | Response: 201
+2025-10-06 13:43:39,186 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-06 13:43:39,197 | INFO | fastapi_app | Response: 204
+2025-10-06 13:43:39,197 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-06 13:43:39,201 | INFO | fastapi_app | Response: 200
+2025-10-06 13:58:15,161 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:58:16,572 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 13:58:16,582 | INFO | fastapi_app | Database tables ready
+2025-10-06 13:59:43,105 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 13:59:43,582 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:43,598 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 13:59:43,716 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:43,716 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 13:59:43,729 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:43,729 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 13:59:43,855 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:43,860 | INFO | fastapi_app | Request: PUT http://testserver/preferences/3
+2025-10-06 13:59:44,007 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:44,023 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 13:59:44,148 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:44,153 | INFO | fastapi_app | Request: DELETE http://testserver/preferences/4
+2025-10-06 13:59:44,283 | INFO | fastapi_app | Response: 204
+2025-10-06 13:59:44,284 | INFO | fastapi_app | Request: GET http://testserver/preferences/4
+2025-10-06 13:59:44,295 | INFO | fastapi_app | Response: 404
+2025-10-06 13:59:44,300 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 13:59:44,447 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:44,447 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 13:59:44,579 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:44,594 | INFO | fastapi_app | Request: GET http://testserver/reviews/2
+2025-10-06 13:59:44,606 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:44,618 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 13:59:44,749 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:44,757 | INFO | fastapi_app | Request: GET http://testserver/reviews/3
+2025-10-06 13:59:44,761 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:44,774 | INFO | fastapi_app | Request: PUT http://testserver/reviews/3
+2025-10-06 13:59:45,036 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:45,046 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 13:59:45,254 | INFO | fastapi_app | Response: 201
+2025-10-06 13:59:45,279 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-06 13:59:45,305 | INFO | fastapi_app | Response: 200
+2025-10-06 13:59:45,329 | INFO | fastapi_app | Request: DELETE http://testserver/reviews/4
+2025-10-06 13:59:45,463 | INFO | fastapi_app | Response: 204
+2025-10-06 13:59:45,470 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-06 13:59:45,476 | INFO | fastapi_app | Response: 200
+2025-10-06 14:08:16,760 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:08:16,768 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:12:24,062 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:12:25,569 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:12:25,578 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:13:25,525 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:13:25,536 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:14:28,518 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:14:28,553 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:14:28,561 | INFO | fastapi_app | Response: 200
+2025-10-06 14:14:28,581 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 14:14:28,602 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:14:28,607 | INFO | fastapi_app | Response: 200
+2025-10-06 14:18:25,535 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:18:25,546 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:28:26,449 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:28:26,464 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:30:42,638 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:30:42,813 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:30:42,914 | INFO | fastapi_app | Response: 200
+2025-10-06 14:30:42,925 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 14:30:43,144 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:30:43,152 | INFO | fastapi_app | Response: 200
+2025-10-06 14:34:42,067 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:34:42,091 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:36:46,477 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:36:46,483 | INFO | fastapi_app | Response: 400
+2025-10-06 14:36:46,654 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:36:46,662 | INFO | fastapi_app | Response: 200
+2025-10-06 14:36:46,677 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 14:36:46,852 | INFO | fastapi_app | Response: 201
+2025-10-06 14:36:46,874 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:36:46,887 | INFO | fastapi_app | Response: 200
+2025-10-06 14:44:42,538 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:44:42,554 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:45:36,531 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:45:36,540 | INFO | fastapi_app | Response: 400
+2025-10-06 14:45:36,701 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:45:36,711 | INFO | fastapi_app | Response: 200
+2025-10-06 14:45:36,745 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:45:36,756 | INFO | fastapi_app | Response: 200
+2025-10-06 14:49:42,762 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:49:42,786 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:50:15,173 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:50:15,188 | INFO | fastapi_app | Response: 400
+2025-10-06 14:50:15,376 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:50:15,376 | INFO | fastapi_app | Response: 200
+2025-10-06 14:50:15,404 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 14:50:15,439 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:50:15,444 | INFO | fastapi_app | Response: 200
+2025-10-06 14:54:43,112 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:54:43,136 | INFO | fastapi_app | Database tables ready
+2025-10-06 14:56:45,493 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-06 14:56:45,496 | INFO | fastapi_app | Response: 400
+2025-10-06 14:56:45,650 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 14:56:45,665 | INFO | fastapi_app | Response: 200
+2025-10-06 14:56:45,676 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 14:56:46,165 | INFO | fastapi_app | Response: 201
+2025-10-06 14:56:46,180 | INFO | fastapi_app | Request: GET http://testserver/reviews/20
+2025-10-06 14:56:46,190 | INFO | fastapi_app | Response: 200
+2025-10-06 14:59:43,264 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-06 14:59:43,276 | INFO | fastapi_app | Database tables ready
+2025-10-06 15:00:35,798 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-06 15:00:35,808 | INFO | fastapi_app | Response: 200
+2025-10-06 15:00:35,808 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-06 15:00:36,301 | INFO | fastapi_app | Response: 201
+2025-10-07 07:35:56,259 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-07 07:35:56,329 | INFO | fastapi_app | Database tables ready
+2025-10-07 07:36:34,557 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:36:34,568 | INFO | fastapi_app | Response: 400
+2025-10-07 07:36:34,812 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:36:34,816 | INFO | fastapi_app | Response: 400
+2025-10-07 07:36:34,827 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-07 07:36:34,835 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:34,844 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:36:34,844 | INFO | fastapi_app | Response: 400
+2025-10-07 07:36:34,855 | INFO | fastapi_app | Request: PUT http://testserver/preferences/3
+2025-10-07 07:36:34,871 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:34,879 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:36:34,998 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,006 | INFO | fastapi_app | Request: DELETE http://testserver/preferences/4
+2025-10-07 07:36:35,144 | INFO | fastapi_app | Response: 204
+2025-10-07 07:36:35,149 | INFO | fastapi_app | Request: GET http://testserver/preferences/4
+2025-10-07 07:36:35,157 | INFO | fastapi_app | Response: 404
+2025-10-07 07:36:35,161 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:36:35,285 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,296 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:36:35,413 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,423 | INFO | fastapi_app | Request: GET http://testserver/reviews/2
+2025-10-07 07:36:35,424 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,435 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:36:35,580 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,583 | INFO | fastapi_app | Request: GET http://testserver/reviews/3
+2025-10-07 07:36:35,583 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,596 | INFO | fastapi_app | Request: PUT http://testserver/reviews/3
+2025-10-07 07:36:35,604 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,612 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:36:35,751 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,758 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:36:35,764 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,768 | INFO | fastapi_app | Request: DELETE http://testserver/reviews/10
+2025-10-07 07:36:35,909 | INFO | fastapi_app | Response: 204
+2025-10-07 07:36:35,911 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:36:35,911 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,928 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:36:35,938 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,941 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-07 07:36:35,944 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,959 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:36:35,970 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:35,973 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-07 07:36:35,984 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:35,993 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:36:36,003 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:36,005 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-07 07:36:36,013 | INFO | fastapi_app | Response: 204
+2025-10-07 07:36:36,016 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-07 07:36:36,019 | INFO | fastapi_app | Response: 404
+2025-10-07 07:36:36,028 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:36:36,035 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:36,040 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-07 07:36:36,045 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:36,053 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:36:36,060 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:36,063 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-07 07:36:36,074 | INFO | fastapi_app | Response: 200
+2025-10-07 07:36:36,083 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:36:36,090 | INFO | fastapi_app | Response: 201
+2025-10-07 07:36:36,092 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-07 07:36:36,100 | INFO | fastapi_app | Response: 204
+2025-10-07 07:36:36,102 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-07 07:36:36,107 | INFO | fastapi_app | Response: 200
+2025-10-07 07:43:42,850 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-07 07:43:42,867 | INFO | fastapi_app | Database tables ready
+2025-10-07 07:47:27,442 | INFO | fastapi_app | Request: POST http://testserver/customers/
+2025-10-07 07:47:27,442 | INFO | fastapi_app | Response: 404
+2025-10-07 07:47:27,590 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:47:27,610 | INFO | fastapi_app | Response: 400
+2025-10-07 07:47:27,616 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-07 07:47:27,616 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:27,631 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:47:27,634 | INFO | fastapi_app | Response: 400
+2025-10-07 07:47:27,634 | INFO | fastapi_app | Request: PUT http://testserver/preferences/3
+2025-10-07 07:47:27,659 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:27,667 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:47:28,148 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:28,158 | INFO | fastapi_app | Request: DELETE http://testserver/preferences/4
+2025-10-07 07:47:28,287 | INFO | fastapi_app | Response: 204
+2025-10-07 07:47:28,291 | INFO | fastapi_app | Request: GET http://testserver/preferences/4
+2025-10-07 07:47:28,299 | INFO | fastapi_app | Response: 404
+2025-10-07 07:47:28,307 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:47:28,427 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:28,436 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:47:28,564 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:28,572 | INFO | fastapi_app | Request: GET http://testserver/reviews/2
+2025-10-07 07:47:28,575 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:28,583 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:47:28,748 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:28,755 | INFO | fastapi_app | Request: GET http://testserver/reviews/3
+2025-10-07 07:47:28,755 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:28,767 | INFO | fastapi_app | Request: PUT http://testserver/reviews/3
+2025-10-07 07:47:28,780 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:28,780 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:47:28,949 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:28,956 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:47:28,963 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:28,963 | INFO | fastapi_app | Request: DELETE http://testserver/reviews/13
+2025-10-07 07:47:29,119 | INFO | fastapi_app | Response: 204
+2025-10-07 07:47:29,123 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:47:29,129 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:29,139 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:47:29,149 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,155 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-07 07:47:29,158 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:29,169 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:47:29,174 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,184 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-07 07:47:29,196 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:29,208 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:47:29,218 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,221 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-07 07:47:29,228 | INFO | fastapi_app | Response: 204
+2025-10-07 07:47:29,229 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-07 07:47:29,233 | INFO | fastapi_app | Response: 404
+2025-10-07 07:47:29,274 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:47:29,284 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,286 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-07 07:47:29,292 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:29,304 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:47:29,310 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,314 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-07 07:47:29,327 | INFO | fastapi_app | Response: 200
+2025-10-07 07:47:29,343 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:47:29,352 | INFO | fastapi_app | Response: 201
+2025-10-07 07:47:29,354 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-07 07:47:29,361 | INFO | fastapi_app | Response: 204
+2025-10-07 07:47:29,363 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-07 07:47:29,367 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:09,445 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-07 07:52:09,458 | INFO | fastapi_app | Database tables ready
+2025-10-07 07:52:43,247 | INFO | fastapi_app | Request: POST http://testserver/customers/
+2025-10-07 07:52:43,247 | INFO | fastapi_app | Response: 404
+2025-10-07 07:52:43,415 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:52:43,427 | INFO | fastapi_app | Response: 400
+2025-10-07 07:52:43,432 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-07 07:52:43,441 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:43,441 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:52:43,451 | INFO | fastapi_app | Response: 400
+2025-10-07 07:52:43,462 | INFO | fastapi_app | Request: PUT http://testserver/preferences/3
+2025-10-07 07:52:43,477 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:43,477 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:52:43,958 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:43,962 | INFO | fastapi_app | Request: DELETE http://testserver/preferences/4
+2025-10-07 07:52:44,069 | INFO | fastapi_app | Response: 204
+2025-10-07 07:52:44,069 | INFO | fastapi_app | Request: GET http://testserver/preferences/4
+2025-10-07 07:52:44,069 | INFO | fastapi_app | Response: 404
+2025-10-07 07:52:44,087 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:52:44,222 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,237 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:52:44,363 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,371 | INFO | fastapi_app | Request: GET http://testserver/reviews/2
+2025-10-07 07:52:44,372 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,372 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:52:44,506 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,506 | INFO | fastapi_app | Request: GET http://testserver/reviews/3
+2025-10-07 07:52:44,506 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,520 | INFO | fastapi_app | Request: PUT http://testserver/reviews/3
+2025-10-07 07:52:44,522 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,538 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:52:44,738 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,738 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:52:44,738 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,738 | INFO | fastapi_app | Request: DELETE http://testserver/reviews/16
+2025-10-07 07:52:44,871 | INFO | fastapi_app | Response: 204
+2025-10-07 07:52:44,871 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:52:44,871 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,888 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:52:44,888 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,888 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-07 07:52:44,906 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,910 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:52:44,910 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,910 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-07 07:52:44,931 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:44,977 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:52:44,983 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:44,986 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-07 07:52:44,991 | INFO | fastapi_app | Response: 204
+2025-10-07 07:52:44,993 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-07 07:52:44,998 | INFO | fastapi_app | Response: 404
+2025-10-07 07:52:45,034 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:52:45,051 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:45,060 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-07 07:52:45,066 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:45,074 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:52:45,080 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:45,084 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-07 07:52:45,092 | INFO | fastapi_app | Response: 200
+2025-10-07 07:52:45,096 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:52:45,109 | INFO | fastapi_app | Response: 201
+2025-10-07 07:52:45,111 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-07 07:52:45,113 | INFO | fastapi_app | Response: 204
+2025-10-07 07:52:45,113 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-07 07:52:45,117 | INFO | fastapi_app | Response: 200
+2025-10-07 07:53:15,468 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-07 07:53:15,486 | INFO | fastapi_app | Database tables ready
+2025-10-07 07:55:39,437 | INFO | fastapi_app | Starting up and creating tables if not exist
+2025-10-07 07:55:39,454 | INFO | fastapi_app | Database tables ready
+2025-10-07 07:57:23,317 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:57:23,331 | INFO | fastapi_app | Response: 400
+2025-10-07 07:57:23,331 | INFO | fastapi_app | Request: GET http://testserver/preferences/2
+2025-10-07 07:57:23,331 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:23,350 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:57:23,356 | INFO | fastapi_app | Response: 400
+2025-10-07 07:57:23,361 | INFO | fastapi_app | Request: PUT http://testserver/preferences/3
+2025-10-07 07:57:23,378 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:23,380 | INFO | fastapi_app | Request: POST http://testserver/preferences/
+2025-10-07 07:57:23,860 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:23,867 | INFO | fastapi_app | Request: DELETE http://testserver/preferences/4
+2025-10-07 07:57:23,978 | INFO | fastapi_app | Response: 204
+2025-10-07 07:57:23,978 | INFO | fastapi_app | Request: GET http://testserver/preferences/4
+2025-10-07 07:57:23,978 | INFO | fastapi_app | Response: 404
+2025-10-07 07:57:23,999 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:57:24,128 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,128 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:57:24,259 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,259 | INFO | fastapi_app | Request: GET http://testserver/reviews/2
+2025-10-07 07:57:24,275 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,283 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:57:24,414 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,414 | INFO | fastapi_app | Request: GET http://testserver/reviews/3
+2025-10-07 07:57:24,428 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,428 | INFO | fastapi_app | Request: PUT http://testserver/reviews/3
+2025-10-07 07:57:24,443 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,443 | INFO | fastapi_app | Request: POST http://testserver/reviews/
+2025-10-07 07:57:24,576 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,576 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:57:24,576 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,594 | INFO | fastapi_app | Request: DELETE http://testserver/reviews/19
+2025-10-07 07:57:24,727 | INFO | fastapi_app | Response: 204
+2025-10-07 07:57:24,727 | INFO | fastapi_app | Request: GET http://testserver/reviews/4
+2025-10-07 07:57:24,727 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,744 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:57:24,746 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,753 | INFO | fastapi_app | Request: GET http://test/preferences/1
+2025-10-07 07:57:24,755 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,765 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:57:24,766 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,766 | INFO | fastapi_app | Request: PUT http://test/preferences/2
+2025-10-07 07:57:24,782 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,787 | INFO | fastapi_app | Request: POST http://test/preferences/
+2025-10-07 07:57:24,794 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,794 | INFO | fastapi_app | Request: DELETE http://test/preferences/3
+2025-10-07 07:57:24,804 | INFO | fastapi_app | Response: 204
+2025-10-07 07:57:24,806 | INFO | fastapi_app | Request: GET http://test/preferences/3
+2025-10-07 07:57:24,810 | INFO | fastapi_app | Response: 404
+2025-10-07 07:57:24,821 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:57:24,829 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,831 | INFO | fastapi_app | Request: GET http://test/reviews/1
+2025-10-07 07:57:24,838 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,845 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:57:24,851 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,854 | INFO | fastapi_app | Request: PUT http://test/reviews/2
+2025-10-07 07:57:24,862 | INFO | fastapi_app | Response: 200
+2025-10-07 07:57:24,868 | INFO | fastapi_app | Request: POST http://test/reviews/
+2025-10-07 07:57:24,868 | INFO | fastapi_app | Response: 201
+2025-10-07 07:57:24,877 | INFO | fastapi_app | Request: DELETE http://test/reviews/3
+2025-10-07 07:57:24,882 | INFO | fastapi_app | Response: 204
+2025-10-07 07:57:24,883 | INFO | fastapi_app | Request: GET http://test/reviews/3
+2025-10-07 07:57:24,884 | INFO | fastapi_app | Response: 200
